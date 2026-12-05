@@ -126,24 +126,24 @@ Both Python programs were executed with the test inputs below. **All 13 test cas
 
 | Test ID | Test input / scenario | Expected result | Actual test result |
 |---|---|---|---|
-| S1 | Marks 95%, attendance 90%, income Rs. 40,000 | Eligible; Full Scholarship | **PASS** — Full Scholarship displayed |
-| S2 | Marks 85%, attendance 88%, income Rs. 50,000 | Eligible; Partial Scholarship | **PASS** — Partial Scholarship displayed |
-| S3 | Marks 79%, attendance 90%, income Rs. 40,000 | Not eligible; marks reason displayed | **PASS** — Correct marks reason displayed |
-| S4 | Marks 90%, attendance 84%, income Rs. 60,000 | Not eligible; attendance and income reasons displayed | **PASS** — Both reasons displayed |
-| S5 | Empty name, followed by a valid name | Empty name rejected; program asks again | **PASS** — Empty name rejected |
-| S6 | Marks 101%, followed by valid marks, attendance, and income | Invalid percentage rejected; program continues | **PASS** — Invalid percentage rejected |
-| S7 | Income -1, followed by valid income | Negative income rejected; program continues | **PASS** — Negative income rejected |
+| S1 | Marks 95%, attendance 90%, income Rs. 40,000 | Eligible; Full Scholarship | **PASS**  |
+| S2 | Marks 85%, attendance 88%, income Rs. 50,000 | Eligible; Partial Scholarship | **PASS** —  |
+| S3 | Marks 79%, attendance 90%, income Rs. 40,000 | Not eligible; marks reason displayed | **PASS** |
+| S4 | Marks 90%, attendance 84%, income Rs. 60,000 | Not eligible; attendance and income reasons displayed | **PASS** —  |
+| S5 | Empty name, followed by a valid name | Empty name rejected; program asks again | **PASS**  |
+| S6 | Marks 101%, followed by valid marks, attendance, and income | Invalid percentage rejected; program continues | **PASS** |
+| S7 | Income -1, followed by valid income | Negative income rejected; program continues | **PASS** |
 
 ### Smart Pharmacy Inventory and Sales System — Test Cases
 
 | Test ID | Test input / scenario | Expected result | Actual test result |
 |---|---|---|---|
-| P1 | Stock 30, sold 8, unit price Rs. 20 | Sale Rs. 160; remaining stock 22 | **PASS** — Correct sale and stock displayed |
-| P2 | Stock 12, sold 5, unit price Rs. 15 | Sale Rs. 75; remaining stock 7; low-stock warning | **PASS** — Correct sale, stock, and warning displayed |
-| P3 | Stock 5; try selling 8, then enter 3 | Excess quantity rejected; valid sale accepted | **PASS** — Insufficient-stock message displayed; valid sale processed |
-| P4 | Stock 10, sold 10 | Remaining stock 0; low-stock warning | **PASS** — Warning displayed |
-| P5 | Negative stock, unit price, and quantity entered before valid values | Negative values rejected | **PASS** — Invalid values rejected |
-| P6 | Empty medicine name, followed by a valid name | Empty name rejected; program asks again | **PASS** — Empty name rejected |
+| P1 | Stock 30, sold 8, unit price Rs. 20 | Sale Rs. 160; remaining stock 22 | **PASS**  |
+| P2 | Stock 12, sold 5, unit price Rs. 15 | Sale Rs. 75; remaining stock 7; low-stock warning | **PASS** |
+| P3 | Stock 5; try selling 8, then enter 3 | Excess quantity rejected; valid sale accepted | **PASS** |
+| P4 | Stock 10, sold 10 | Remaining stock 0; low-stock warning | **PASS**  |
+| P5 | Negative stock, unit price, and quantity entered before valid values | Negative values rejected | **PASS**  |
+| P6 | Empty medicine name, followed by a valid name | Empty name rejected; program asks again | **PASS** |
 
 ### Test Summary
 
